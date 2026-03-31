@@ -17,10 +17,14 @@ BIRDSIZE,SCIENAME,UNITSIZE
 56,Egretta thula,cm
 11,Myiopsitta monachus,inches
 28,Myiopsitta monachus,cm
-12.5,"Psittacara holochlorus",inches
-32,"Psittacara holochlorus",cm
-15,"Psittacara mitratus",inches
-38,"Psittacara mitratus",cm
+12.5,"Psittacara holochlorus
+",inches
+32,"Psittacara holochlorus
+",cm
+15,"Psittacara mitratus
+",inches
+38,"Psittacara mitratus
+",cm
 13,Aratinga nenday,inches
 33,Aratinga nenday,cm
 13,Psittacara erythrogenys,inches
@@ -103,9 +107,6 @@ BIRDSIZE,SCIENAME,UNITSIZE
 9,Myiarchus sagrae,inches
 19,Myiarchus sagrae,cm
 22,Myiarchus sagrae,cm
-61,Coragyps atratus,cm
-81,Cathartes aura,cm
-120,Gymnogyps californianus,cm
 63,Pandion haliaetus,cm
 17,Gampsonyx swainsonii,cm
 38,Elanus leucurus,cm

@@ -18,7 +18,7 @@ Micropygia schomburgkii,broad round short,rounded short,darker brown,olive-brown
 Coturnicops noveboracensis,round short,rounded short,darker brown,brownish-yellow,dark brown,brownish-yellowdark brown,both,aquatic inscts,seeds,Yellow Rail,Gruiformes
 Hapalocrex flaviventer,short square,rounded short,white brown markings,grayish-brown,grayish-brown,brownish-black with narrow white bars,both,gastropods,insects,Yellow-breasted Crake,Gruiformes
 Laterallus ruber,short square,rounded short,brownish-black,brownish-black,pale reddish-brown,brown with narrow slightly paler bars,both,insects,,Ruddy Crake,Gruiformes
-Laterallus albigularis,round short,rounded broad,dark brown,reddish-brown,olive-brown,olive-brown with dark streaks,both ,insects,seeds,White-throated Crake,Gruiformes
+Laterallus albigularis,round short,rounded broad,dark brown,reddish-brown,olive-brown,olive-brown with dark streaks,both,insects,seeds,White-throated Crake,Gruiformes
 Laterallus exilis,short square,rounded short,medium grey,fuscous brown,pale grey,dark brown with reddish-brown or chestnut,both,insects,seeds,Gray-breasted Crake,Gruiformes
 Laterallus jamaicensis,round short,rounded short,white and dark streaks washed with chestnut,olive-brown ,olive-brown with a rufous crown,dark brown with a prominent white patch,both,aquatic invertebrates,seeds,Black Rail,Gruiformes
 Onychoprion aleuticus,long and pointed,Long and narrow,darkish grey,white,white ,mid-grey,both,marine fish,zooplankton,Aleutian Tern,Gruiformes
@@ -43,8 +43,10 @@ Asio otus,long and narrow,long narrow,dark brown or blackish,mix of black brown 
 Trogon elegans,square-tipped,rounded,black white,coppery-green rose-red,black,gray,m,insects,fruit,Elegant Trogon,Trogoniformes
 Euptilotis neoxenus,square-tipped,broad,iridescent-dark-blue white black,dark-green bright-red,dark-green,glossy-green,m,insects,fruit,Eared Quetzal,Trogoniformes
 Myiopsitta monachus,pointed,narrow,green,green gray,green gray,green blue,both,seeds,fruit,Monk Parakeet,Psittaciformes
-"Psittacara holochlorus",pointed,narrow,green,green light-green,green red orange,green,both,seeds,fruit,Green Parakeet,Psittaciformes
-"Psittacara mitratus",pointed,narrow,green,green,green red,green hint of red,both,seeds,fruit,Mitred Parakeet,Psittaciformes
+"Psittacara holochlorus
+",pointed,narrow,green,green light-green,green red orange,green,both,seeds,fruit,Green Parakeet,Psittaciformes
+"Psittacara mitratus
+",pointed,narrow,green,green,green red,green hint of red,both,seeds,fruit,Mitred Parakeet,Psittaciformes
 Aratinga nenday,pointed,narrow,blue bright-green,blue bright-green,bright-green black,blue bright-green,both,seeds,fruit,Nanday Parakeet,Psittaciformes
 Psittacara erythrogenys,pointed,narrow,green,green,red green,green red,both,seeds,fruit,Red-masked Parakeet,Psittaciformes
 Psittacula krameri,long,rounded,green,light-green,red green,dark-green green,f,seeds,fruit,Rose-ringed Parakeet,Psittaciformes
@@ -73,11 +75,11 @@ Myiarchus sagrae,long,short,brown light-brown,white light-brown brown,brown gray
 Anser brachyrhynchus,U-Shaped,Narrow,grey with a broad white tip,mid-gray-brown,rich dark brown,light grey,both,tundra plants,grasses,Pink-footed Goose,Anseriformes
 Melanitta nigra,U-Shaped,Narrow,black brown-grey,black brown-gray,black brown-gray,black brown-grey,m,crustaceans molluscs,insects small fish,Common Scoter,Anseriformes
 Mergellus albellus,V-Shaped,Narrow,white,white,white with black mask,white,m,larvae,insects small fish,Smew,Anseriformes
-Ortalis ruficauda,Large long,Wide,brown orange,brown,brown,brown,both ,seeds leaves,fruit,Rufous-vented Chachalaca,Galliformes
+Ortalis ruficauda,Large long,Wide,brown orange,brown,brown,brown,both,seeds leaves,fruit,Rufous-vented Chachalaca,Galliformes
 Callipepla californica,Pointed,Narrow,grey-brown,gray-brown light colored belly,brown,grey-brown,m,seeds leaves,berries insects,California Quail,Galliformes
 Podilymbus gigas,Pointed,Narrow,dark brown,dark brown,almost black,dark brown,both,larvae,insects small fish,Atitlan Grebe,Podicipediformes
 Columba palumbus,Pointed,Narrow,grey,grey blue black pink/purple,grey,grey with white patches,both,leaves vegetable matter,seeds nuts fruit berries,Common Wood Pigeon,Columbiformes
-Crotophaga ani,Long pointed,Narrow,glossy black,glossy black,glossy black,glossy black,both ,eggs hatchlings,termites large insects frogs lizzards,Smooth-billed Ani,Cuculiformes
+Crotophaga ani,Long pointed,Narrow,glossy black,glossy black,glossy black,glossy black,both,eggs hatchlings,termites large insects frogs lizzards,Smooth-billed Ani,Cuculiformes
 Tapera naevia,Long pointed,Narrow,grey-brown with white tip,grey black brown off-white,brown,brown black,both,large insects,fruit seeds,Striped Cuckoo,Cuculiformes
 Nyctiphrynus mcleodii,Narrow long,Narrow,brown with white tip,grey-brown rusty brown,grey-brown rusty brown,brown with white spots,both,insects,,Eared Poorwill,Caprimulgiformes
 Chaetura brachyura,Short,Long Narrow,off-white,black with pale rump,black,black,both,insects,,Short-tailed Swift,Apodiformes
@@ -90,20 +92,16 @@ Haematopus palliatus,Short thin,Narrow,brown,dark brown white belly,black,dark b
 Hydrobates pelagicus,Short squared broad,Wide,black,black white rump,black,black white band,both,small fish squid plankton,,European Storm-Petrel,Procellariiformes
 Melanotis caerulescens,Long U-Shaped,Wide,blue,blue,blue,blue,both,vegetable matter,insects larvae,Blue Mockingbird,Passeriformes
 Psittirostra psittacea,Short squared,Narrow,dark green,dark green olive green belly,yellow,dark green,m,insects,fruit blossoms buds,Ou,Passeriformes
-Coragyps atratus,shortsquared,broad rounded,black,black - gray,gray,black-white,both,carriondead animals,small mammalsbirdsreptiles,Black Vulture,Cathartiformes
-Cathartes aura,longrounded,broad slightly tapered,dark brownblack,dark brownblack red,redbarewhite,dark brownblack-lighter pacth,both,carriondead animals,,Turkey Vulture,Cathartiformes
-Gymnogyps californianus,Wedge-shaped tail,broad,black,black,bald red orange yellow orange,baldwhite,both,scavenger,carrion, California Condor,Cathartiformes
 Pandion haliaetus,roundshort,long narrow,white - black,brown - white,white - brown ,brown,both,fish,small mammals/birds,Osprey,Accipitriformes
 Gampsonyx swainsonii,longsquared/rounded,long pointed narrow span,black-white,gray-brown-white,gray-brown,gray-brown-black,both,insects(grasshoppers),small reptiles/rodents,Pearl Kite,Accipitriformes
-Elanus leucurus,long and thin rounded tip,long narrow,white-narrow black,gray-white,white-black,gray-black,both ,micesvoles,insectssmall birds,White-tailed Kite,Accipitriformes
-Chondrohierax uncinatus,long arrow rounded,broad rounded,black-narrow white bars,dark gray-black,dark grayblack,dark gray-black-white,both ,small birdssmall mammals,insects,Hook-billed Kite,Accipitriformes
+Elanus leucurus,long and thin rounded tip,long narrow,white-narrow black,gray-white,white-black,gray-black,both,micesvoles,insectssmall birds,White-tailed Kite,Accipitriformes
+Chondrohierax uncinatus,long arrow rounded,broad rounded,black-narrow white bars,dark gray-black,dark grayblack,dark gray-black-white,both,small birdssmall mammals,insects,Hook-billed Kite,Accipitriformes
 Chondrohierax wilsonii,longrounded,pointed slight curves,gray-black,dark gray/black white,white,gray-black,both,small vertebrates,insects,Cuban Kite,Accipitriformes
 Leptodon cayanensis,longrounded,short broad,black,gray-white,gray,dark brown black,both,small mammals,reptilesinsects,Gray-headed kite,Accipitriformes
 Elanoides forficatus,longdeeply forked,long narrow,white,black-white,white-black,black-white-silvery,both,mammalsreptiles,fish,Swallow-tailed Kite,Accipitriformes
 Morphnus guianensis,longrounded,broad rounded,dark white ,dark brown-black,black,darkwhite,both,large mammals,fishbirdreptile,Crested Eagle,Accipitriformes
 Archilochus colubris,Forked,Pointed,Dark with metallic greenish,Metallic green above grayish-white below,green-red,black-grayish white,m,flower nectars,insectsspiders,Ruby-throated Hummingbird,Apodiformes
- Megaceryle alcyon,Shortpointed,rounded broad,blue gray white,blue gray white blue,Blue-gray,Bluish gray,m,fish,crayfishinsectsreptiles,Belted Kingfisher,Coraciiformes 
-Ardea herodias,Long and tapered,rounded broad,blue gray,blue gray white,Pale grayblack,blue-gray,both,fish,Crustaceans amphibians,Great Blue Heron, Pelecaniformes
+ Megaceryle alcyon,Shortpointed,rounded broad,blue gray white,blue gray white blue,Blue-gray,Bluish gray,m,fish,crayfishinsectsreptiles,Belted Kingfisher,Coraciiformes
 Spizaetus melanoleucus,longrounded,rounded broad,black white,black white,blackwhite,blackwhite,both,birdsmammals,reptilesamphibians,Black-and-white Hawk-Eagle,Accipitriformes
 Buteo jamaicensis,broad rounded,rounded broad,reddish-brown,dark brown reddish-brown,dark brown,dark brown,both,small mammals,carrion,Red-tailed Hawk,Accipitriformes
 Setophaga petechia,notched,pointed,black yellow,bright yellow,bright yellowyeddish brown,blackyellow,m,insects,nectar,yellow warbler,Passeriformes
