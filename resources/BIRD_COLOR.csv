@@ -1,0 +1,36 @@
+BIRDPART,SCIENAME,COLOR,GENDER
+body,Trogon elegans,gray,f
+head,Euptilotis neoxenus,gray,f
+body,Euptilotis neoxenus,gray,f
+chin,Psittacula krameri,black,m
+collar,Psittacula krameri,black-pink,m
+breast,Anas acuta,white,m
+wing,Anas acuta,black outline-grey speculum,f
+head,Anas acuta,brown,f
+body,Anas acuta,brown-white,f
+body,Melanitta nigra,brown grey,f
+head,Melanitta nigra,brown gray with pale face,f
+wing,Melanitta nigra,brown grey,f
+body,Mergellus albellus,white black,f
+head,Mergellus albellus,rusty brown white throat and cheek patch,f
+wing,Mergellus albellus,white black,f
+body,Callipepla californica,grey-brown,m
+head,Callipepla californica,black dark brown,m
+wing,Callipepla californica,grey-brown,m
+body,Psittirostra psittacea,dark green olive green belly,f
+head,Psittirostra psittacea,green,f
+wing,Psittirostra psittacea,dark green,f
+body,Archilochus colubris,green white,f
+head,Archilochus colubris,green red,m
+tail,Archilochus colubris,green white,f
+body,Megaceryle alcyon,blue gray brown,f
+head,Megaceryle alcyon,gray blue head,m
+body,Setophaga petechia,black yellow green,f
+body,Falco sparverius,brown black,f
+tail,Amazona farinosa,dark spots in the form of stripes,f
+neck,Amazona auropalliata,red scalloping,m
+back,Pachyramphus aglaiae,brown,f
+head,Pachyramphus aglaiae,black,f
+belly,Pachyramphus aglaiae,pale white,f
+body,Calidris ferruginea,brighter and more vibrant coloration during mating season,m
+body,Buteo plagiatus,slightly darker,f

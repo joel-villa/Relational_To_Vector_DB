@@ -1,0 +1,15 @@
+HABITATDESC,HABITATTYPE,HABITATID
+Area of land dominated by trees,Forests,1
+Dominated by grass and/or shrubs/bushes,"Shrublands, Savannas, and Thickets",2
+"Hot, dry, devoid of vegetation, little precipitation",Desert and Arid Habitats,3
+"Valley, dry creek, gulch",Arroyos and Canyons,4
+"High point, peak or summit of a mountain",High Mountains,5
+Waste disposal site,Landfills and Dumps,6
+"Open area vegetated by grasses, herbs, and other non-woodly plants","Fields, Meadows, and Grasslands",7
+Land along the sea,Coasts and Shorelines,8
+"Area where soil is saturated by freshwater, inundation",Freshwater Wetlands,9
+Standing bodies of water or natural flow of running water,"Lakes, Ponds, and Rivers",10
+"Area where soil is saturated by saltwater, inundation",Saltwater Wetlands,11
+Nature found within towns and cities,Urban and Suburban Habitats,12
+"Extreme cold, long winters",Tundra and Boreal Habitats,13
+Area of the ocean outside coastal areas,Open Ocean,14

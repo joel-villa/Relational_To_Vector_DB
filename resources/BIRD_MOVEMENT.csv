@@ -1,0 +1,175 @@
+MOVEMENT,SCIENAME
+quick-jerky,Icterus gularis
+soaring,Falco femoralis
+swooping,Falco femoralis
+swimming,Anas acuta
+gliding,Anas acuta
+gliding,Aquila chrysaetos
+soaring,Aquila chrysaetos
+diving,Haliaeetus leucocephalus
+flapping,Haliaeetus leucocephalus
+soaring,Haliaeetus leucocephalus
+slow walking,Botaurus lentiginosus
+motionless,Botaurus lentiginosus
+slow walking,Ardea herodias
+slow wing-beats,Ardea herodias
+flapping,Pelecanus erythrorhynchos
+swimming,Pelecanus erythrorhynchos
+soaring,Pelecanus erythrorhynchos
+slow wing-beats,Nyctanassa violacea
+slow walking,Nyctanassa violacea
+running,Egretta thula
+rapid wing-beats,Egretta thula
+walking,Egretta thula
+hover,Trogon elegans
+swooping,Euptilotis neoxenus
+hovering,Euptilotis neoxenus
+flapping,Myiopsitta monachus
+flapping,"Psittacara holochlorus"
+flapping,"Psittacara mitratus"
+flapping,Aratinga nenday
+flapping,Psittacara erythrogenys
+flapping,Psittacula krameri
+flapping,Thectocercus acuticaudatus
+floating,Anser brachyrhynchus
+flapping,Anser brachyrhynchus
+floating,Melanitta nigra
+swimming,Melanitta nigra
+wobbling,Melanitta nigra
+flapping,Melanitta nigra
+flying,Melanitta nigra
+floating,Mergellus albellus
+swimming,Mergellus albellus
+wobbling,Mergellus albellus
+flapping,Mergellus albellus
+flying,Mergellus albellus
+wobbling,Ortalis ruficauda
+flapping,Ortalis ruficauda
+walking,Ortalis ruficauda
+walking,Callipepla californica
+flapping,Callipepla californica
+floating,Podilymbus gigas
+swimming,Podilymbus gigas
+wobbling,Podilymbus gigas
+flapping,Podilymbus gigas
+flying,Podilymbus gigas
+walking,Columba palumbus
+flapping,Columba palumbus
+flying,Columba palumbus
+running,Crotophaga ani
+wobbling,Crotophaga ani
+flying,Crotophaga ani
+flying,Tapera naevia
+flapping,Tapera naevia
+soaring,Nyctiphrynus mcleodii
+flying,Nyctiphrynus mcleodii
+flying,Chaetura brachyura
+soaring,Chaetura brachyura
+soaring,Hirundapus caudacutus
+fast flying,Hirundapus caudacutus
+flying,Phaethornis longirostris
+hovering,Phaethornis longirostris
+hawking,Colibri delphinae
+hovering,Colibri delphinae
+flying,Colibri delphinae
+minimal flying,Rallus obsoletus
+walking,Rallus obsoletus
+running,Rallus obsoletus
+swimming,Rallus obsoletus
+walking,Himantopus mexicanus
+running,Himantopus mexicanus
+diving,Himantopus mexicanus
+flying,Himantopus mexicanus
+running,Haematopus palliatus
+diving,Haematopus palliatus
+flying,Haematopus palliatus
+walking,Haematopus palliatus
+saoring,Hydrobates pelagicus
+flying,Hydrobates pelagicus
+flying,Melanotis caerulescens
+flapping,Melanotis caerulescens
+flying,Psittirostra psittacea
+flapping,Psittirostra psittacea
+flapping,Aratinga weddellii
+flapping,Brotogeris versicolurus
+flapping,Brotogeris chiriri
+direct flight,Amazona farinosa
+direct flight,Amazona autumnalis
+direct flight,Amazona viridigenalis
+direct flight,Rhynchopsitta pachyrhyncha
+direct flight,Amazona auropalliata
+direct flight,Amazona finschi
+direct flight,Amazona oratrix
+hovering,Pachyramphus aglaiae
+direct flight,Empidonax wrightii
+direct flight,Empidonax alnorum
+direct flight,Empidonax oberholseri
+direct flight,Empidonax minimus
+direct flight,Mitrephanes phaeocercus
+direct flight,Empidonax traillii
+direct flight,Empidonax virescens
+direct flight,Legatus leucophaius
+direct flight,Empidonax hammondii
+direct flight,Myiarchus sagrae
+Soaring gliding,Coragyps atratus
+Soaring gliding,Cathartes aura
+Soaring gliding,Gymnogyps californianus
+Soaring hovering diving,Pandion haliaetus
+Soaring gliding,Gampsonyx swainsonii
+Hovering gliding,Elanus leucurus
+Soaring  gliding,Chondrohierax uncinatus
+Soaring gliding,Chondrohierax wilsonii
+Soaring gliding,Leptodon cayanensis
+Soaring gliding,Elanoides forficatus
+Soaring gliding,Morphnus guianensis
+Hovering direct flight,Archilochus colubris
+Direct flight, Megaceryle alcyon
+Soaringgliding,Ardea herodias
+Soaring gliding,Spizaetus melanoleucus
+Soaring gliding,Buteo jamaicensis
+Direct flight,Setophaga petechia
+Direct flight,Thryothorus ludovicianus
+Hovering diving direct flight,Falco sparverius
+Direct flight,Aegolius acadicus
+Direct flight,Sialia sialis
+Direct flight,Columba livia
+Direct flight,Perisoreus canadensis
+Soaring and gliding,Phalacrocorax auritus
+Direct flight with rapid wing beats,Coccyzus erythropthalmus
+Soaring and gliding,Platalea ajaja
+Direct flight with rapid wing beats,Melanerpes erythrocephalus
+Soaring and gliding,Butorides virescens
+Direct flight with rapid wing beats,Aythya valisineria
+Direct flight with rapid wing beats,Charadrius vociferus
+Soaring gliding,Antigone canadensis
+swimming diving wading,Fulica alai
+floating swimming waddling,Fulica americana
+swimming diving wading,Porphyrio martinica 
+swimming diving wading flying,Porphyrio flavirostris
+floating swimming wobbling flapping flying,Calidris ferruginea
+running wobbling flying,Micropygia schomburgkii
+running wobbling swimming,Coturnicops noveboracensis
+walking running hopping,Hapalocrex flaviventer
+hop flutter fly,Laterallus ruber
+running wobbling flying,Laterallus albigularis
+running wading swimming flying,Laterallus exilis
+running wading swimming flying,Laterallus jamaicensis
+diving swimming flying,Onychoprion aleuticus
+walking running hopping,Mustelirallus erythrops
+running wading swimming flying,Heliornis fulica
+glides running walking,Calidris falcinellus
+walking running flying,Egretta eulophotes
+wading stalking standing still,Agamia agami
+hover,Buteo plagiatus
+hover,Parabuteo unicinctus
+flying hover attack,Buteo albonotatus
+erratic acrobatic flight,Chordeiles minor
+rapid erratic wing beats and sharp turns,Chordeiles gundlachii
+sudden jerky movements while in flight,Accipiter striatus
+fast and agile flight,Accipiter henstii
+flapping gliding hover,Tyto alba
+erratic acrobatic flight,Gymnasio nudipes
+flying perching hopping and walking,Megascops barbarus
+flying perching hopping and walking,Bubo scandiacus
+erratic flight hopping climbing,Micrathene whitneyi
+"distinctive buoyant ""wavering"" flight",Asio otus
